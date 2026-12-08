@@ -3,7 +3,7 @@
 A command-line cryptography utility written in Python, using only the standard library. It was built to demonstrate how secure hashing, key derivation, message authentication and file integrity checks work in practice.
 
 ## Features
-
+ 
 - **Hashing:** SHA-256 and SHA-512 digests for text strings and files (large files are read in chunks).
 - **Key derivation:** PBKDF2-HMAC with a configurable salt and iteration count.
 - **HMAC:** generate a tag for a message with a shared secret, then verify that the message is authentic and unmodified.
